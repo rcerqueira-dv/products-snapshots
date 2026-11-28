@@ -31,6 +31,10 @@ export default function App() {
                   destination: "/ProductsSnapshots/CreateProductSnapshotPage",
                 },
                 {
+                  label: "Edit",
+                  destination: "/ProductsSnapshots/EditProductSnapshotPage",
+                },
+                {
                   label: t("NavigationMenu.productSnapshot.index"),
                   destination: "/ProductsSnapshots/IndexProductSnapshotPage",
                 },

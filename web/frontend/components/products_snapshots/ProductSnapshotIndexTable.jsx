@@ -95,7 +95,7 @@ function ProductSnapshotIndexTable() {
   }, []);
 
   const handleEdit = (id) => {
-    navigate(`/ProductsSnapshots/EditProductSnapshotPage/${id}`);
+    navigate(`/ProductsSnapshots/EditProductSnapshotPage/`, { id });
   };
 
   const handleDelete = async (id) => {
@@ -155,30 +155,28 @@ function ProductSnapshotIndexTable() {
 
   return (
     <Frame>
-      <Page title="Sales by product">
-        <LegacyCard>
-          <DataTable
-            columnContentTypes={[
-              'text',
-              'text',
-              'datetime',
-              'text',
-              'datetime',
-              'text'
-            ]}
-            headings={[
-              'Name',
-              'Products',
-              'Created At',
-              'Type',
-              'Last Restored',
-              'Options'
-            ]}
-            rows={rows}
-          />
-        </LegacyCard>
-        {showToast && <Toast content={toastContent} onDismiss={() => setShowToast(false)} />}
-      </Page>
+      <LegacyCard>
+        <DataTable
+          columnContentTypes={[
+            'text',
+            'text',
+            'datetime',
+            'text',
+            'datetime',
+            'text'
+          ]}
+          headings={[
+            'Name',
+            'Products',
+            'Created At',
+            'Type',
+            'Last Restored',
+            'Options'
+          ]}
+          rows={rows}
+        />
+      </LegacyCard>
+      {showToast && <Toast content={toastContent} onDismiss={() => setShowToast(false)} />}
     </Frame>
   );
 }

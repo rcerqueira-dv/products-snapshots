@@ -9,6 +9,7 @@
   },
   "NavigationMenu": {
     "pageName": "Page name",
+    "back": "Back",
     "productSnapshot": {
       "create": "Create Product Snapshot",
       "index": "Product Snapshots",
